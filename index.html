@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人网站</title>
+  <meta name="description" content="这是我的个人网站，用来展示我的介绍、作品和联系方式。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="nav-logo" href="#top">我的网站</a>
+      <ul class="nav-links">
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#projects">作品</a></li>
+        <li><a href="#contact">联系我</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== 首页大标题区 ===== -->
+  <section id="top" class="hero">
+    <div class="container">
+      <h1>你好，我是 <span class="highlight">[你的名字]</span></h1>
+      <p class="hero-sub">这是我的个人网站。在这里，你可以了解我是谁、我做过什么，以及怎么联系我。</p>
+      <a class="btn" href="#about">了解更多</a>
+    </div>
+  </section>
+
+  <!-- ===== 关于我 ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>关于我</h2>
+      <p>在这里写一段自我介绍，比如：我是做什么的、有什么爱好、为什么建这个网站。</p>
+      <p>这段文字现在只是占位内容，你可以随时打开 <code>index.html</code> 修改成你自己的话。</p>
+    </div>
+  </section>
+
+  <!-- ===== 我的作品 ===== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2>我的作品</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>作品一</h3>
+          <p>这里放一个作品简介，比如你做过的一个项目、一篇文章或一张照片。</p>
+        </div>
+        <div class="card">
+          <h3>作品二</h3>
+          <p>第二件作品的简介。</p>
+        </div>
+        <div class="card">
+          <h3>作品三</h3>
+          <p>第三件作品的简介。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 联系我 ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>联系我</h2>
+      <p>想和我聊聊？可以通过下面的方式找到我：</p>
+      <ul class="contact-list">
+        <li>📧 邮箱：<a href="mailto:你的邮箱@example.com">你的邮箱@example.com</a></li>
+        <li>🐦 微博 / 知乎 / GitHub：<a href="#">你的账号链接</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> [你的名字] · 用 HTML / CSS / JavaScript 制作</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
