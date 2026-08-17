@@ -167,6 +167,12 @@ git push -u origin main
 
 ## 第 A 步：先搞清楚你的服务器情况
 
+> **✅ 你的情况速查（SharkTech + wesh.eu.cc）**
+> - 服务器：SharkTech（美国机房）→ **不用 ICP 备案**，可以直接上线
+> - 系统：Linux → 推荐装宝塔面板
+> - 域名：wesh.eu.cc（在 Gname 免费注册的，支持 A 记录解析）
+> - 你的完整路线：**① 拿到服务器 IP 和 root 密码 → ② 装宝塔面板 → ③ 上传网站文件 → ④ 在 Gname 里把 wesh.eu.cc 解析到服务器 IP → ⑤ 宝塔里申请 HTTPS**
+
 先回答这几个问题，答案决定后面的做法：
 
 | 问题 | 怎么判断 | 影响 |
