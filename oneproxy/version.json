@@ -1,0 +1,20 @@
+{
+  "versionCode": 7,
+  "versionName": "1.4.1",
+  "apkUrl": "https://weshoes.cn/app/oneproxy/oneproxy-v1.4.1.apk",
+  "changelog": "v1.4.1 修复检查更新连不上：\n• 更新线路扩到四条：直连、jsDelivr、主站、GitHub，自动逐条尝试\n• 含 v1.4.0 长按节点测试延迟/测试速度",
+  "forceUpdate": false,
+  "sha256": "d115e6eba908d923664dc3f5c5e4b41b320bae8b23d6341b6f3506b42daaccdf",
+  "apkSize": 19634431,
+  "apkParts": [
+    "oneproxy-v1.4.1.apk.b64.000",
+    "oneproxy-v1.4.1.apk.b64.001",
+    "oneproxy-v1.4.1.apk.b64.002",
+    "oneproxy-v1.4.1.apk.b64.003",
+    "oneproxy-v1.4.1.apk.b64.004",
+    "oneproxy-v1.4.1.apk.b64.005",
+    "oneproxy-v1.4.1.apk.b64.006",
+    "oneproxy-v1.4.1.apk.b64.007",
+    "oneproxy-v1.4.1.apk.b64.008"
+  ]
+}
